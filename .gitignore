@@ -1,0 +1,5 @@
+atlas_key.txt
+atlas_salt.bin
+_plain/
+__pycache__/
+.DS_Store
